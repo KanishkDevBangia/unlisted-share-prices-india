@@ -1,9 +1,9 @@
 {
- "asOf": "2026-11-01T06:32:30Z",
- "pricesAsOf": "2026-10-25",
+ "asOf": "2026-12-01T06:30:31Z",
+ "pricesAsOf": "2026-11-24",
  "companies": 30,
- "ipos": 222,
+ "ipos": 240,
  "delayDays": 7,
- "open": 6,
- "upcoming": 1
+ "open": 3,
+ "upcoming": 9
 }

@@ -9,10 +9,10 @@ per-company financials) live on **https://buyunlistedshares.com** and behind the
 
 | file | rows | what |
 |---|---|---|
-| `data/prices-sample.csv` | 30 | the 30 most-tracked unlisted / pre-IPO companies on the desk (its own tracking score), with the indicative price **as of 2026-10-25** (7 days before the push), lot size, minimum ticket, ISIN, status and page URL |
-| `data/ipo-calendar.csv` | 222 | the IPO calendar (mainboard + SME): name, board, status, exchange, open/close dates, price band, lot, issue size, allotment and listing dates. No GMP, no subscription figures here: those are on the site and the API |
+| `data/prices-sample.csv` | 30 | the 30 most-tracked unlisted / pre-IPO companies on the desk (its own tracking score), with the indicative price **as of 2026-11-24** (7 days before the push), lot size, minimum ticket, ISIN, status and page URL |
+| `data/ipo-calendar.csv` | 240 | the IPO calendar (mainboard + SME): name, board, status, exchange, open/close dates, price band, lot, issue size, allotment and listing dates. No GMP, no subscription figures here: those are on the site and the API |
 
-**Pushed 2026-11-01** (`data/meta.json` has the exact timestamp). Refreshed on the **1st of every month** (06:40 UTC); a commit is made
+**Pushed 2026-12-01** (`data/meta.json` has the exact timestamp). Refreshed on the **1st of every month** (06:40 UTC); a commit is made
 only when a figure changed. The first day's commits (`380e0a8` … `0140cb3`, 21 Sep 2026) carried the full tables for a few
 hours before the desk settled on the sample policy; they are superseded and should not be cited as current.
 
